@@ -1,6 +1,6 @@
 ## Attribute Predictor Models
 
-[Race model (ResNet-50)](https://drive.google.com/open?id=1m0-olim6jqsSXg1msOwRaYnYhwiIma-9])
+[Race model (ResNet-50)](https://drive.google.com/open?id=1m0-olim6jqsSXg1msOwRaYnYhwiIma-9)
 This model was trained using AFAD, IMFDB, MegaAsian, MORPH3, and UTKFace datasets.
 
 [Gender model (ResNet-50)](https://drive.google.com/open?id=16IjuVXUYFSLSAEd6mChuf-Ys1FNc2xEZ)
