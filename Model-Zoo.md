@@ -8,3 +8,16 @@ This model was trained using AAF, AFAD, AgeDB, CACD, IMDB-WIKI, IMFDB, MegaAgeAs
 
 [Age model (ResNet-50)](https://drive.google.com/open?id=1B2_h5DwPEFRbHNPbnEk6A01_eUqZ_LlF)
 This model was trained using AAF, AFAD, AgeDB, IMDB-WIKI, IMFDB, MegaAgeAsian, MORPH3, and UTKFace datasets.
+
+If you use any of the models above please cite the paper below as they are described in it.
+
+```
+@misc{albiero2020does,
+    title={How Does Gender Balance In Training Data Affect Face Recognition Accuracy?},
+    author={Vítor Albiero and Kai Zhang and Kevin W. Bowyer},
+    year={2020},
+    eprint={2002.02934},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV}
+}
+```
