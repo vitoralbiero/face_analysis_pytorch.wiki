@@ -1,3 +1,7 @@
+## Recognition Models
+[ArcFace (ResNet-101)](https://drive.google.com/file/d/1eeCJBHepGCrxbFx4N4OEohuzlCNTeSwB/view?usp=sharing)
+This model was trained using the MS1MV2 dataset.
+
 ## Attribute Predictor Models
 
 [Race model (ResNet-50)](https://drive.google.com/open?id=1m0-olim6jqsSXg1msOwRaYnYhwiIma-9)
@@ -9,7 +13,7 @@ This model was trained using AAF, AFAD, AgeDB, CACD, IMDB-WIKI, IMFDB, MegaAgeAs
 [Age model (ResNet-50)](https://drive.google.com/open?id=1B2_h5DwPEFRbHNPbnEk6A01_eUqZ_LlF)
 This model was trained using AAF, AFAD, AgeDB, IMDB-WIKI, IMFDB, MegaAgeAsian, MORPH3, and UTKFace datasets.
 
-If you use any of the models above please cite the paper below as they are described in it.
+If you use any of the attribute predictor models above please cite the paper below as they are described in it.
 
 ```
 @misc{albiero2020does,
